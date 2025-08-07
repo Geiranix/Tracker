@@ -1,0 +1,57 @@
+.exercise-layout{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.exerciseCard{
+    display: flex;
+    flex-direction:column;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    width: 350px;
+    padding: 0 4px 0 4px;
+    border-radius: 8px;
+     box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      transition: box-shadow 0.3s ease;
+
+}
+/* .exerciseCard:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+} */
+.title-section,.icon-wrapper,.weight-wrapper,.progress-poscard,.progress-negcard{
+    display: flex;
+    flex-direction: row;
+}
+.title-section{
+    justify-content: space-between;
+    align-items: center;
+}
+.icon-wrapper{
+    column-gap: 7px;
+}
+.weight-wrapper{
+    justify-content: space-between;
+    align-items: center;
+}
+.progress-section{
+    display: flex;
+    flex-direction: column;
+}
+.progress-poscard,.progress-negcard{
+    width: 130px;
+    height: 32px;
+    border-radius: 10px;
+    background-color: rgba(200, 236, 200,0.3);
+    color: rgb(179, 243, 179);
+    align-items: center;
+}
+.progress-negcard{
+    background-color: rgba(237, 156, 172,0.3);
+    color: rgb(248, 131, 131);
+}
+.date{
+    border-top: 0.5px solid black;
+    max-height:60px ;
+}
